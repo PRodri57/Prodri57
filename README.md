@@ -22,9 +22,9 @@ I'm interested in **internships and junior software development opportunities**,
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | Python, Java, JavaScript, C |
+| **Languages** | Python, Java, C, Rust |
 | **Frontend** | React, Tailwind CSS, Bootstrap |
-| **Backend & desktop** | Python, Java, PySide6, CustomTkinter, Qt |
+| **Backend & desktop** | Python, Java, PySide6 |
 | **Databases & services** | PostgreSQL, Supabase, MongoDB, Neo4j |
 | **Tools & environments** | Git, Linux |
 
